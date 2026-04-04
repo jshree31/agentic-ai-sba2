@@ -1,0 +1,16 @@
+[project]
+name = "agentic-ai-sba2"
+version = "0.1.0"
+description = "Hands-on implementations of LangChain fundamentals—including LCEL chains,
+memory, agents, embeddings, pgvector-based RAG pipelines, and LangSmith tracing—built
+as part of an agentic AI learning journey."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.2.15",
+    "langchain-classic>=1.0.3",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.26",
+    "langchain-openai>=1.1.12",
+    "python-dotenv>=1.2.2",
+]
